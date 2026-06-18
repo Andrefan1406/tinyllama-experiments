@@ -1,0 +1,57 @@
+# ==== Виртуальное окружение (никогда не коммитим) ====
+venv/
+.venv/
+env/
+ENV/
+
+# ==== Веса моделей и чекпойнты (бэкап на флешку, не в git!) ====
+tinyllama_ft_6426/
+tinyllama_ft_final/
+tinyllama_ft_final_6426/
+tinyllama_ft_test/
+checkpoint-*/
+**/checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+*.onnx
+
+# ==== Кэш Hugging Face / датасетов ====
+.cache/
+hf_cache/
+
+# ==== Python ====
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ==== Jupyter ====
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# ==== Большие датасеты ====
+# По умолчанию .jsonl коммитим (обычно небольшие).
+# Если train_*.jsonl весит сотни МБ — раскомментируй строки ниже
+# и тоже клади их на флешку:
+# *.jsonl
+# source.txt
+
+# ==== Логи и выводы обучения ====
+*.log
+runs/
+wandb/
+output/
+outputs/
+logs/
+
+# ==== ОС и редакторы ====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
